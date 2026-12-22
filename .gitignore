@@ -1,0 +1,18 @@
+
+# keep external deps as submodules later
+
+# keep locally, do not commit
+
+# --- build artifacts (do not commit) ---
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.so
+**/*.o
+**/*.a
+**/*.dylib
+**/*.dll
+**/*.egg-info/
+**/build/
+**/dist/
+**/.ninja_*
